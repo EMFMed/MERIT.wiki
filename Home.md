@@ -10,4 +10,4 @@ MERIT is designed to be efficient, extensible and allow for rapid prototyping of
 
 MERIT uses MATLAB 2014b or higher.
 
-The complete [Getting Started Guide](Getting Started) summarises the steps required to download and run MERIT. A step-by-step script is provided which loads the sample data acquired using the BRIGID dataset [[1]](http://iopscience.iop.org/article/10.1088/2057-1976/aaaaff/meta), visualises the signals, creates and views the imaging domain and performs beamforming.
+The complete [Getting Started Guide](Getting-Started) summarises the steps required to download and run MERIT. A step-by-step script is provided which loads the sample data acquired using the BRIGID dataset [[1]](http://iopscience.iop.org/article/10.1088/2057-1976/aaaaff/meta), visualises the signals, creates and views the imaging domain and performs beamforming.
