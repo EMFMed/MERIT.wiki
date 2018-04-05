@@ -8,8 +8,6 @@ MERIT is designed to be efficient, extensible and allow for rapid prototyping of
 
 # Quick Start Guide
 
-MERIT will run using MATLAB 2014b or higher.
-To use:
-1) Download the repository.
-1) Open MATLAB and navigate to the folder where +merit is downloaded.
-1) Run merit.test_image() to confirm that everything is installed correctly.
+MERIT uses MATLAB 2014b or higher.
+
+The complete [Getting Started Guide](Getting Started) summarises the steps required to download and run MERIT. A step-by-step script is provided which loads the sample data acquired using the BRIGID dataset [[1]](http://iopscience.iop.org/article/10.1088/2057-1976/aaaaff/meta), visualises the signals, creates and views the imaging domain and performs beamforming.
