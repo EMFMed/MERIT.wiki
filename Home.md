@@ -28,6 +28,16 @@ Bug reports, feature requests, or code or documentation contributions are welcom
 
 If you have used and cited MERIT, please consider adding your publication here (using the Github Issue Tracker: [how-to guide](https://help.github.com/articles/creating-an-issue/)).
 
+## Journal Publications
+
+* [Sensitivity and Specificity Estimation Using Patient-Specific Microwave Imaging in Diverse Experimental Breast Phantoms](https://ieeexplore.ieee.org/abstract/document/8428660)
+
 * [Microwave Breast Imaging: experimental tumour phantoms for the evaluation of new breast cancer diagnosis systems](http://iopscience.iop.org/article/10.1088/2057-1976/aaaaff/meta)
 
 * [Parameter Search Algorithms for Microwave Radar-Based Breast Imaging: Focal Quality Metrics as Fitness Functions](http://www.mdpi.com/1424-8220/17/12/2823)
+
+## Conference Publications
+
+* [Effects of Interpatient Variance on Microwave Breast Images: Experimental Evaluation](https://ieeexplore.ieee.org/abstract/document/8513673)
+
+* [Evaluation of Experimental Microwave Radar-Based Images: Evaluation Criteria](https://ieeexplore.ieee.org/abstract/document/8608682)
