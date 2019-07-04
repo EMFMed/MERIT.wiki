@@ -36,6 +36,8 @@ If you have used and cited MERIT, please consider adding your publication here (
 
 * [Parameter Search Algorithms for Microwave Radar-Based Breast Imaging: Focal Quality Metrics as Fitness Functions](http://www.mdpi.com/1424-8220/17/12/2823)
 
+* [A 16‐modified antipodal Vivaldi antenna array for microwave‐based breast tumor imaging applications](https://onlinelibrary.wiley.com/doi/full/10.1002/mop.31873)
+
 ## Conference Publications
 
 * [Effects of Interpatient Variance on Microwave Breast Images: Experimental Evaluation](https://ieeexplore.ieee.org/abstract/document/8513673)
